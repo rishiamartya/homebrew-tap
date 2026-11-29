@@ -7,7 +7,7 @@ cask "amartya" do
   desc "Minimal native macOS desktop terminal widget"
   homepage "https://github.com/rishiamartya/amartya-widget"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "~ %amartya.app"
 end
